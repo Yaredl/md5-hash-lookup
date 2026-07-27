@@ -13,7 +13,7 @@ A local web tool for looking up MD5 hashes against a precomputed database of com
 
 1. Clone this repo into your XAMPP `htdocs` folder:
    ```
-   git clone <your-repo-url> C:\xampp\htdocs\hash_cracker
+   git clone repo-url C:\xampp\htdocs\hash_cracker
    ```
    (or `/opt/lampp/htdocs/hash_cracker` on Linux)
 
