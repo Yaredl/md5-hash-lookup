@@ -1,0 +1,7 @@
+# Ignore the real config file since it may contain live database credentials
+config.php
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
