@@ -1,4 +1,4 @@
-# MD5 Hash Lookup Tool
+# MD5 Hash Lookup Tool (web based)
 
 A local web tool for looking up MD5 hashes against a precomputed database of common passwords (rainbow table style lookup). Built with HTML, PHP, and MySQL for use with XAMPP.
 
